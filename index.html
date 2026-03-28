@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>OMKAR // DIGITAL ARCHITECT</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary": "#c47fff",
+              "inverse-on-surface": "#55545b",
+              "outline": "#76747b",
+              "outline-variant": "#48474d",
+              "primary-fixed-dim": "#00deec",
+              "error-dim": "#d7383b",
+              "on-secondary-fixed": "#620061",
+              "primary-container": "#00eefc",
+              "error": "#ff716c",
+              "on-primary": "#005d63",
+              "error-container": "#9f0519",
+              "on-secondary-container": "#fff5f9",
+              "on-tertiary-fixed-variant": "#580092",
+              "on-secondary-fixed-variant": "#920091",
+              "secondary-fixed": "#ffbdf3",
+              "secondary-fixed-dim": "#ffa6f3",
+              "inverse-primary": "#006a71",
+              "surface": "#0e0e13",
+              "on-tertiary-container": "#ffffff",
+              "surface-dim": "#0e0e13",
+              "on-tertiary-fixed": "#280047",
+              "secondary-dim": "#ff51fa",
+              "surface-container-highest": "#25252d",
+              "primary-dim": "#00deec",
+              "tertiary-fixed": "#d199ff",
+              "background": "#0e0e13",
+              "on-primary-container": "#005359",
+              "on-secondary": "#400040",
+              "secondary": "#ff51fa",
+              "primary-fixed": "#00eefc",
+              "surface-tint": "#8ff5ff",
+              "on-background": "#f9f5fd",
+              "on-primary-fixed-variant": "#005e64",
+              "surface-variant": "#25252d",
+              "tertiary-container": "#9d05ff",
+              "on-error": "#490006",
+              "tertiary-dim": "#a533ff",
+              "on-error-container": "#ffa8a3",
+              "inverse-surface": "#fcf8ff",
+              "on-tertiary": "#340059",
+              "on-surface-variant": "#acaab1",
+              "surface-container-high": "#1f1f26",
+              "surface-container-lowest": "#000000",
+              "tertiary-fixed-dim": "#c787ff",
+              "on-primary-fixed": "#003f43",
+              "primary": "#8ff5ff",
+              "surface-container": "#19191f",
+              "secondary-container": "#a900a9",
+              "on-surface": "#f9f5fd",
+              "surface-container-low": "#131319",
+              "surface-bright": "#2c2b33"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Manrope"],
+              "label": ["Space Grotesk"]
+            },
+            borderRadius: {"DEFAULT": "0rem", "lg": "0rem", "xl": "0rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #0e0e13;
+            color: #f9f5fd;
+            overflow-x: hidden;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(37, 37, 45, 0.4);
+            backdrop-filter: blur(20px);
+            border-left: 2px solid #8ff5ff;
+        }
+        .hud-scanline {
+            background: linear-gradient(to bottom, transparent 50%, rgba(143, 245, 255, 0.05) 50%);
+            background-size: 100% 4px;
+            pointer-events: none;
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at center, rgba(143, 245, 255, 0.15) 0%, transparent 70%);
+        }
+        /* Custom scrollbar for cybernetic feel */
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-track { background: #0e0e13; }
+        ::-webkit-scrollbar-thumb { background: #8ff5ff; }
+    </style>
+</head>
+<body class="font-body selection:bg-primary selection:text-on-primary">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-10 py-6 max-w-full bg-surface/40 backdrop-blur-xl">
+<div class="text-2xl font-bold tracking-tighter text-[#8ff5ff] drop-shadow-[0_0_10px_rgba(143,245,255,0.5)] font-['Space_Grotesk'] uppercase">
+            OMKAR
+        </div>
+<div class="hidden md:flex gap-10 font-['Space_Grotesk'] tracking-tight uppercase">
+<a class="text-[#8ff5ff] border-b-2 border-[#8ff5ff] pb-1 hover:drop-shadow-[0_0_8px_#8ff5ff] transition-all duration-300" href="#projects">Projects</a>
+<a class="text-white/70 hover:text-[#8ff5ff] hover:drop-shadow-[0_0_8px_#8ff5ff] transition-all duration-300" href="#skills">Skills</a>
+<a class="text-white/70 hover:text-[#8ff5ff] hover:drop-shadow-[0_0_8px_#8ff5ff] transition-all duration-300" href="#experience">Experience</a>
+<a class="text-white/70 hover:text-[#8ff5ff] hover:drop-shadow-[0_0_8px_#8ff5ff] transition-all duration-300" href="#contact">Contact</a>
+</div>
+<button class="bg-primary/10 border border-primary/30 text-primary px-6 py-2 font-label uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-500 scale-95 active:opacity-80">
+            Connect
+        </button>
+</nav>
+<!-- UI Overlay / HUD Elements -->
+<div class="fixed inset-0 hud-scanline z-40"></div>
+<div class="fixed top-1/2 left-4 -translate-y-1/2 flex flex-col gap-4 z-40 opacity-30">
+<div class="w-px h-24 bg-primary"></div>
+<span class="rotate-90 origin-left text-[10px] font-label tracking-[0.3em] uppercase text-primary">System.Status: Active</span>
+</div>
+<!-- Hero Section -->
+<section class="relative h-screen flex flex-col items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-20" data-alt="Abstract 3D network of glowing cyan geometric shapes and tech spheres floating in a dark digital void with neon lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYT5ayXKADkjekxZCPpGN_FvbEj9eoGD2ojmH0Gvd7ur-81JnQsWfiDTBGmLsJ1vB8MvNgRLXC7MYM6aXPm9K7oIIudETDQ348wScuB1mZGP6ZPNMeLSMUqQ8uqBLtpDonfcTf89P43Hr5-64hpqshqiwUoprr7up4IXXOtPN7KA3O3xmHVtDMyLovUeWuKrCpUKnrKkAfuE4wTeXMKhEvu0GnKR_3JTmBadFvkTFP6E8ZUHOp1H4KvWx0yF_TFZyaDUlgBYtUSJ0"/>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 text-center px-4">
+<span class="font-label text-secondary tracking-[0.5em] uppercase text-xs mb-4 block">Digital Architect // Portfolio v4.0</span>
+<h1 class="font-headline text-5xl md:text-8xl font-bold tracking-tighter leading-none text-on-surface mb-8">
+                OMKAR <span class="text-primary">—</span><br/>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-primary via-tertiary to-secondary">WEB DEVELOPER</span>
+</h1>
+<p class="max-w-2xl mx-auto font-body text-lg text-on-surface-variant mb-12">
+                Engineering high-end digital experiences where code becomes crystalline structure. Specialized in 3D web environments and futuristic interfaces.
+            </p>
+<div class="flex flex-col md:flex-row gap-6 justify-center items-center">
+<a class="group relative px-10 py-4 bg-primary text-on-primary font-label font-bold uppercase tracking-widest transition-all duration-300 hover:shadow-[0_0_30px_#8ff5ff]" href="#projects">
+                    View Projects
+                </a>
+<a class="px-10 py-4 border border-outline-variant hover:border-secondary hover:text-secondary font-label uppercase tracking-widest transition-all duration-300" href="#contact">
+                    Get In Touch
+                </a>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+<span class="material-symbols-outlined text-primary text-3xl">keyboard_double_arrow_down</span>
+</div>
+</section>
+<!-- Skills / About Section (Asymmetric Layout) -->
+<section class="py-32 px-10 max-w-7xl mx-auto" id="skills">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
+<div class="md:col-span-4 sticky top-32">
+<h2 class="font-headline text-4xl font-bold text-primary mb-6">CORE<br/>TECHNE</h2>
+<p class="font-body text-on-surface-variant leading-relaxed">
+                    My approach is clinical and precise. I treat the DOM as a 3D canvas, leveraging high-performance libraries to create seamless, low-latency interfaces.
+                </p>
+</div>
+<div class="md:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-px bg-outline-variant/20">
+<!-- Skill Card 1 -->
+<div class="glass-panel p-10 hover:bg-surface-bright transition-colors duration-500">
+<span class="material-symbols-outlined text-secondary text-4xl mb-6">deployed_code</span>
+<h3 class="font-headline text-xl font-bold mb-4">Web Development</h3>
+<p class="text-sm text-on-surface-variant font-body">Crafting scalable architectures using React, Next.js, and specialized state management protocols.</p>
+</div>
+<!-- Skill Card 2 -->
+<div class="glass-panel p-10 hover:bg-surface-bright transition-colors duration-500 border-l-0 border-t-2 sm:border-t-0 sm:border-l-2 border-primary">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">view_in_ar</span>
+<h3 class="font-headline text-xl font-bold mb-4">Three.js / WebGL</h3>
+<p class="text-sm text-on-surface-variant font-body">Generating immersive 3D environments that run directly in the browser with custom shaders.</p>
+</div>
+<!-- Skill Card 3 -->
+<div class="glass-panel p-10 hover:bg-surface-bright transition-colors duration-500 border-l-0 border-t-2 border-primary">
+<span class="material-symbols-outlined text-tertiary text-4xl mb-6">data_object</span>
+<h3 class="font-headline text-xl font-bold mb-4">React / JS</h3>
+<p class="text-sm text-on-surface-variant font-body">Building complex, interactive logic layers that bridge the gap between user and machine.</p>
+</div>
+<!-- Skill Card 4 -->
+<div class="glass-panel p-10 hover:bg-surface-bright transition-colors duration-500 border-l-0 sm:border-l-2 border-t-2 border-primary">
+<span class="material-symbols-outlined text-primary-fixed-dim text-4xl mb-6">rebase_edit</span>
+<h3 class="font-headline text-xl font-bold mb-4">Blender</h3>
+<p class="text-sm text-on-surface-variant font-body">Modeling and optimizing 3D assets for real-time web delivery and cinematic lighting.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Section (Bento Grid Style) -->
+<section class="py-32 bg-surface-container-low" id="projects">
+<div class="px-10 mb-20">
+<h2 class="font-headline text-6xl font-bold tracking-tighter text-on-surface">SELECTED<br/><span class="text-outline-variant">ARTIFACTS</span></h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 px-10">
+<!-- Project 1: Large Featured -->
+<div class="md:col-span-3 h-[600px] relative overflow-hidden group">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="Futuristic glowing dashboard with data visualizations and neon cyan control panels in a dark high-tech room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNx_RLjtAIRpIQjj1RmaO2u_z_W9COYJ_Mt_CqFtcb9VcSN6Ze0IoiDRxlGf0KthUDcBNDugeKIszuMhVH_JQUbbhcar2UJYXEs678zhdivXRuzzVRQcYddYd3KfnN8zdov-c-xvR49u5R28PgsnYeWYA8cCrnZsVvV9rnfss4YvgpgF7LAFLoiRJAw2FDLZFmigI0V1F5a6aoDWWE7coPbYC7jK0F_2kxzoG19OZOCrNzjcJTev0rL4RrGbxfjWAlSdYsRtCE6pk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-10 left-10 max-w-lg">
+<span class="bg-primary/20 text-primary px-3 py-1 font-label text-[10px] tracking-widest uppercase mb-4 inline-block">Real-time Data</span>
+<h3 class="font-headline text-4xl font-bold text-white mb-2">Neon Dashboard</h3>
+<p class="font-body text-on-surface-variant mb-6">A mission-critical monitoring interface for distributed cloud systems with real-time WebGL visuals.</p>
+<button class="flex items-center gap-2 font-label text-sm uppercase tracking-widest text-primary group-hover:gap-4 transition-all">
+                        INITIATE SEQUENCE <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="md:col-span-1 h-[600px] relative overflow-hidden group">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="Abstract procedural 3D art gallery with crystalline structures and magenta neon light reflections" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_sccQAa3EuVz02YnPoZ_J5wWauxmUMbD5mXzcyM1tIdkNK_xUdyfhCNPaqZX70GlWRNjwFF8sIDrZCZEg7-z5AEoZp9TLATWB49lWu1QFIZRWOfD-6qPo8wir0Eb179V4BTSeGAqhfetWw-SEEOZOO8C6uMVi86lzSqQpi7-9DzqtDHvHEbGCapJkj0kPFfbQ8U5-TTXMqbEfbxbNUwKN7kjz9d8FIApuPGt1SO0CFUSqUYKpGM3oY_I2fpTEYbYnMhbbiz2hsIc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-10 left-10 right-10">
+<span class="bg-secondary/20 text-secondary px-3 py-1 font-label text-[10px] tracking-widest uppercase mb-4 inline-block">Generative Art</span>
+<h3 class="font-headline text-2xl font-bold text-white mb-2">Procedural 3D Gallery</h3>
+<p class="font-body text-sm text-on-surface-variant">An infinite museum generated by noise algorithms.</p>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="md:col-span-2 h-[400px] relative overflow-hidden group">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A dynamic portfolio layout with floating 3D panels and purple light trails against a dark void background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLsmI1rvbevjHv9HqohQvw2CVtWL2FYOCaC7dCrRVZKeaUYytebUTi7BsKXDS5L9sf3EUpw0qmVqGkW0JNv9HUZKik7gP67isJD5epa11eGvvZTRjGpYq6CuEppDGeAQop3veHy1HI4B2Ojxj08qD1Km63GoWBZOjHGaAp05_RVAbXwUN38pncQBk5cXhnypMfeezEu44N_35kwVpwkLfQ3lrsQ6_7SkIOKYrgB1j9-3WjxnqrPuYcLGGwcmuuondBZM2khMiMKDc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-10 left-10">
+<h3 class="font-headline text-2xl font-bold text-white mb-2">Dynamic Portfolio</h3>
+<p class="font-body text-sm text-on-surface-variant">Interactive 3D hub for digital creators.</p>
+</div>
+</div>
+<!-- Project 4 -->
+<div class="md:col-span-2 h-[400px] relative overflow-hidden group">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="Cybernetic landing page with blue glowing networks and deep atmospheric lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmKf7PYLs41I8i8P8ZmaZlFL7BvYY1BbUEc7ApKGJGZah5ckFrZ9xujmDXXseGahQ0ah4ZraaYD0JlTfVSDya95Yodu25PU4rMBc95ikdjLlEDnXiR-3Xs5NeuylQjgm6kmcepcqe51NTeoNcPpBw9Ds_xkLqLpTp-ZlrywwXkNU8hWlMTEcsfSkAVsLpCko9QDxNaA8VP81yAaFqJTzigAIopLIGRg3RaWETPNXd-9E3wNvRLt0a4ofKgf8G22Zsn7kwFEIrob2M"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-10 left-10">
+<h3 class="font-headline text-2xl font-bold text-white mb-2">Interactive Landing Page</h3>
+<p class="font-body text-sm text-on-surface-variant">Converting traffic through high-fidelity visual storytelling.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Lab / Updates Section -->
+<section class="py-32 px-10">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<h2 class="font-headline text-4xl font-bold text-on-surface">LABORATORY<br/>LOGS</h2>
+<div class="flex gap-4">
+<div class="flex flex-col items-end">
+<span class="text-[10px] font-label text-secondary uppercase tracking-[0.2em]">Frequency: High</span>
+<span class="text-[10px] font-label text-outline uppercase tracking-[0.2em]">Updated: 03.24.2024</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6">
+<!-- Feed Item 1 -->
+<div class="aspect-square bg-surface-container-highest relative overflow-hidden group cursor-pointer">
+<img class="w-full h-full object-cover opacity-60 group-hover:opacity-100 group-hover:scale-110 transition-all duration-500" data-alt="Close-up of a high-tech glowing computer chip with intricate circuitry and blue lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEk3IYOxejfL8lwFrACfXY_p2Z95z0QmCRcbV89blLwMWD2748WumrnobTlvkjargAUIMDEgOyLmumg_4mhiqMTuCAsHR1rY9Os3gGXXRN1sgfXYxipXpQccsKQQiza_RoGwSv0hRH0nJh5juVvTuPfTveHOasOnPdJJGiFUYGgE8N00Dy8iK5t5UfxykONc_sHy9u9XS7RBnobbjzreu67_kMlNlMznp0kzNGm1z1S9Ceoxxgh4Ako32mUljrQ-6jQZIIbtNz5nw"/>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-primary/20">
+<span class="material-symbols-outlined text-white text-3xl">add_circle</span>
+</div>
+</div>
+<!-- Feed Item 2 -->
+<div class="aspect-square bg-surface-container-highest relative overflow-hidden group cursor-pointer">
+<img class="w-full h-full object-cover opacity-60 group-hover:opacity-100 group-hover:scale-110 transition-all duration-500" data-alt="Close up of motherboards with glowing data paths and futuristic magenta light streaks" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQOz6gaKPTO-w8WAcMUJ2Oge_5UloOtSI4EqbVX9qvnV0fcXZKk6knCwpSeOuyOeuxhP9hUnmPd2PriHxB62beVQWdF9T6UmzG3JS1aK1car9XC7R3ZUv4wHywwoj5F-sdqDsS4XyhVR61CIbmwClXHsxqK6a1dAR5IyK11MirXNOookKtVgr_-U6-yI8S8FiJyGXrf3-5yYIS_i6XYks6yXukU5IvbD11RfzIFVN-co2lR0h7HB6-SQ3Mb8RJXkUf_-GEoQTVxRY"/>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-secondary/20">
+<span class="material-symbols-outlined text-white text-3xl">add_circle</span>
+</div>
+</div>
+<!-- Feed Item 3 -->
+<div class="aspect-square bg-surface-container-highest relative overflow-hidden group cursor-pointer">
+<img class="w-full h-full object-cover opacity-60 group-hover:opacity-100 group-hover:scale-110 transition-all duration-500" data-alt="Modern geometric prism sculpture floating in a dark room with cyan and magenta light reflections" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUzYeKOgJZmaRZQwl3SFBBHmV4buFMB5XXo1NGVbtASuQVTXSI07hSYwg71nlWsxWWYCcImDhzhDzhTwZCixmLvEVIL7sGxATmlWBprVwXUBLZo4Fu2WUFsv4WWFahdb1YjO_JrBOFVhXH3YjxeFaadWmZX4Pviddkp-PWt81ch0NlNLZwIFZ4HFzr3WZyv3vXowsrqPvaFiOB6jOs1gd0jTxQ7fvizQYfh6ERZIj2um3A3VWiRMd66nAUtU2vp3m6Ookl_z85bEc"/>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-tertiary/20">
+<span class="material-symbols-outlined text-white text-3xl">add_circle</span>
+</div>
+</div>
+<!-- Feed Item 4 -->
+<div class="aspect-square bg-surface-container-highest relative overflow-hidden group cursor-pointer">
+<img class="w-full h-full object-cover opacity-60 group-hover:opacity-100 group-hover:scale-110 transition-all duration-500" data-alt="Dark computer screen displaying glowing cyan lines of code in a futuristic development environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-mpiEK9UG7j3tDfvmaxqEQ3NpW_K4jX_H08ESB6Jj3a3sVLwYCs07r3kOlB_VysrIfdD2Qdba2dL8u3k4mDP87zIpTyZxtG7nUi2W4fPA5YH9KDKr05gKzbcZfZXSxsHH_ixHZBehYk5XhzR9K_M5fbHZzuxg3rV6UrRsZgzZ2xWPlR8TYz-AxtoHF1HSJtDPBuFnaDP0NMjxE-I_5uH5HkdiqNtvkBRExvAAeokeMK1joTYH5fXn4k06lUoez1NE0c3OkcrbbGc"/>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-primary/20">
+<span class="material-symbols-outlined text-white text-3xl">add_circle</span>
+</div>
+</div>
+<!-- Feed Item 5 -->
+<div class="aspect-square bg-surface-container-highest relative overflow-hidden group cursor-pointer hidden lg:block">
+<img class="w-full h-full object-cover opacity-60 group-hover:opacity-100 group-hover:scale-110 transition-all duration-500" data-alt="Abstract visualization of flowing energy streams in purple and cyan colors moving through a digital grid" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBx7yhdR_hr9w8LKrJUYkOV3UyIFoQpFWI1VMjkj2vlXbf_ws99r64qdulyBiSbzs6sfpPgiJyYKfEYv3RMNFBct7HOA3wknkqdOtx8383g1QviFOJakDUFZeWjyBXdDxjpyOzN9pHnlR-C1-yCmvjv-IHmFOEsenoHNWjIPic3r7BbNwWaoBhIfTZ6zqZ86JC7IWqW-4MsmN7zwGXHqTKZIr5yMbsHglnjzeWV9a2yCp_jP9ew3pC7AawAcpfvzKWXfOGBb9mTRiA"/>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-secondary/20">
+<span class="material-symbols-outlined text-white text-3xl">add_circle</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-32 relative" id="contact">
+<div class="absolute inset-0 z-0 overflow-hidden">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-secondary/5 blur-[120px] rounded-full"></div>
+<div class="absolute bottom-0 right-0 w-[400px] h-[400px] bg-primary/5 blur-[100px] rounded-full"></div>
+</div>
+<div class="relative z-10 max-w-5xl mx-auto px-10">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-20">
+<div>
+<h2 class="font-headline text-6xl font-bold text-on-surface mb-8">INITIATE<br/>CONNECTION</h2>
+<p class="font-body text-on-surface-variant mb-12 leading-relaxed text-lg">
+                        Interested in building a digital frontier? Reach out to discuss project architecture, 3D development, or high-end UI systems.
+                    </p>
+<div class="space-y-6">
+<div class="flex items-center gap-6 group">
+<div class="w-12 h-12 bg-surface-container-highest flex items-center justify-center group-hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-primary">mail</span>
+</div>
+<div>
+<span class="block text-[10px] font-label text-outline tracking-widest uppercase">Direct Transmission</span>
+<span class="text-on-surface font-headline font-medium">omkar@digital-architect.xyz</span>
+</div>
+</div>
+<div class="flex items-center gap-6 group">
+<div class="w-12 h-12 bg-surface-container-highest flex items-center justify-center group-hover:bg-secondary/20 transition-colors">
+<span class="material-symbols-outlined text-secondary">location_on</span>
+</div>
+<div>
+<span class="block text-[10px] font-label text-outline tracking-widest uppercase">Node Location</span>
+<span class="text-on-surface font-headline font-medium">Remote // Metaverse</span>
+</div>
+</div>
+</div>
+</div>
+<div class="glass-panel p-10 relative">
+<form class="space-y-8">
+<div class="space-y-2">
+<label class="font-label text-[10px] uppercase tracking-widest text-primary">Subject Name</label>
+<input class="w-full bg-surface-container-highest border-0 border-b border-outline-variant focus:ring-0 focus:border-primary text-on-surface font-body py-4 px-0 placeholder:text-outline-variant transition-all" placeholder="IDENTITY" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label text-[10px] uppercase tracking-widest text-primary">Encryption Address</label>
+<input class="w-full bg-surface-container-highest border-0 border-b border-outline-variant focus:ring-0 focus:border-primary text-on-surface font-body py-4 px-0 placeholder:text-outline-variant transition-all" placeholder="EMAIL@DOMAIN.XYZ" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="font-label text-[10px] uppercase tracking-widest text-primary">Payload Details</label>
+<textarea class="w-full bg-surface-container-highest border-0 border-b border-outline-variant focus:ring-0 focus:border-primary text-on-surface font-body py-4 px-0 placeholder:text-outline-variant transition-all resize-none" placeholder="TRANSMIT YOUR MESSAGE..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary font-label font-bold uppercase tracking-[0.2em] py-5 hover:bg-primary-dim transition-all active:scale-[0.98]">
+                            SEND SIGNAL
+                        </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="fixed bottom-0 left-0 w-full z-50 flex justify-between items-center px-10 py-8 w-full bg-transparent">
+<div class="font-['Space_Grotesk'] text-[10px] tracking-[0.2em] uppercase text-white/40">
+            © 2024 OMKAR // DIGITAL ARCHITECT
+        </div>
+<div class="flex gap-8 font-['Space_Grotesk'] text-[10px] tracking-[0.2em] uppercase">
+<a class="text-white/40 hover:text-[#ff51fa] hover:drop-shadow-[0_0_8px_#ff51fa] transition-all duration-300" href="#">GitHub</a>
+<a class="text-white/40 hover:text-[#ff51fa] hover:drop-shadow-[0_0_8px_#ff51fa] transition-all duration-300" href="#">LinkedIn</a>
+<a class="text-white/40 hover:text-[#ff51fa] hover:drop-shadow-[0_0_8px_#ff51fa] transition-all duration-300" href="#">Instagram</a>
+</div>
+</footer>
+<!-- Three.js Placeholder Logic (Concept representation since scripts aren't interactive in this prompt) -->
+<!-- In a real implementation, a <canvas id="hero-canvas"></canvas> would be here with Three.js rendering -->
+</body></html> 
